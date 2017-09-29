@@ -14,7 +14,7 @@ Para poder asignar números a las líneas que asignemos a las fichas de inventar
 2. Introducir: «Nombre», «Rango desde», «Hasta» y la opción «Solo grupos de captura» dejarla en «No». Si además desea introducir un rango de números para los grupos de captura pondrá la opción «Solo grupos de captura» en «Sí». No olvide asignar la opción «Entidades hijas» según sus preferencias.
 Una vez configurado esto ya puede asignar nuevas líneas a: teléfonos, ordenadores, dispositivos, equipos de red y software, en la pestaña «Líneas» de cada elemento. Además si dispone del plugin _Simcard_ también puede asignar líneas a las tarjetas SIM.
 
-Además en Configuración > General, pestaña «Gestor de líneas» existen varias opciones para configurar aspectos del complemento. 
+Además en Configuración > General, pestaña «Gestor de líneas» existen varias opciones para configurar ciertos aspectos del complemento. 
 
 ## Notas:
 * Solo puede administrar líneas desde los elementos del inventario. Sin embargo el resto de elementos se pueden administrar desde Configuración > Desplegables como el resto de cosas.
